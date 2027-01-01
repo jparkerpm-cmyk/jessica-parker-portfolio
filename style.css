@@ -1,6 +1,6 @@
 /* ================================================
    Jessica Parker Portfolio — Shared Stylesheet
-   Styled to match jparkerpm.com
+   Styled to match the portfolio homepage (Parker PM brand)
    ================================================ */
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -9,14 +9,21 @@
   --font-heading: 'Playfair Display', serif;
   --font-body: 'Inter', sans-serif;
   --font-mono: 'DM Mono', monospace;
-  --ink: hsl(20, 28%, 13%);
-  --ink-light: hsl(25, 18%, 38%);
-  --paper: hsl(36, 55%, 96%);
-  --card: hsl(38, 50%, 94%);
-  --rule: hsl(30, 28%, 80%);
-  --accent: hsl(16, 88%, 52%);
-  --accent-light: hsl(34, 42%, 91%);
-  --white: hsl(38, 60%, 98%);
+  --paper: #FDFBF8;
+  --card: #F7F3ED;
+  --white: #FFFFFF;
+  --ink: #3D3D3B;
+  --ink-light: #5A6B6D;
+  --primary: #14555C;
+  --rule: #E2DFD9;
+  --accent: #8B6914;
+  --accent-fill: #D9A34A;
+  --accent-light: #F5EBD8;
+  --accent-foreground: #3D2A08;
+}
+
+html h1, html h2, html h3, html h4, html h5, html h6 {
+  color: var(--primary);
 }
 
 html { font-size: 16px; scroll-behavior: smooth; }
@@ -24,9 +31,9 @@ html { font-size: 16px; scroll-behavior: smooth; }
 body {
   background-color: var(--paper);
   background-image:
-    radial-gradient(80% 60% at 15% 0%, rgba(240, 82, 25, 0.08), transparent 60%),
-    radial-gradient(70% 50% at 100% 30%, rgba(235, 208, 173, 0.35), transparent 65%),
-    radial-gradient(60% 40% at 50% 100%, rgba(201, 171, 156, 0.18), transparent 70%);
+    radial-gradient(80% 60% at 15% 0%, rgba(20, 85, 92, 0.07), transparent 60%),
+    radial-gradient(70% 50% at 100% 30%, rgba(217, 163, 74, 0.16), transparent 65%),
+    radial-gradient(60% 40% at 50% 100%, rgba(20, 85, 92, 0.05), transparent 70%);
   background-attachment: fixed;
   color: var(--ink);
   font-family: var(--font-body);
@@ -90,7 +97,7 @@ nav {
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: -0.01em;
-  color: var(--ink);
+  color: var(--primary);
   margin-bottom: 16px;
 }
 
@@ -136,7 +143,7 @@ nav {
   font-family: var(--font-heading);
   font-size: 32px;
   font-weight: 700;
-  color: var(--ink);
+  color: var(--primary);
   line-height: 1;
   margin-bottom: 6px;
   letter-spacing: -0.02em;
@@ -179,7 +186,7 @@ h2 {
   line-height: 1.2;
   letter-spacing: -0.01em;
   margin-bottom: 20px;
-  color: var(--ink);
+  color: var(--primary);
 }
 
 p { font-size: 16px; line-height: 1.75; color: var(--ink-light); font-family: var(--font-body); }
@@ -204,7 +211,7 @@ p strong { color: var(--ink); font-weight: 600; }
 .tradeoff-box {
   background: var(--card);
   border: 1px solid var(--rule);
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--accent-fill);
   padding: 28px 32px;
   margin-top: 24px;
   border-radius: 2px;
@@ -223,7 +230,7 @@ p strong { color: var(--ink); font-weight: 600; }
 .tradeoff-text { font-size: 15px; line-height: 1.7; color: var(--ink-light); font-family: var(--font-body); }
 
 .pullquote {
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--accent-fill);
   padding: 24px 32px;
   margin: 32px 0;
   background: var(--card);
@@ -240,6 +247,15 @@ p strong { color: var(--ink); font-weight: 600; }
 }
 
 /* ---- NOTES PAGES ---- */
+.case-header::before, .note-header::before {
+  content: '';
+  display: block;
+  width: 3rem;
+  height: 2px;
+  background: var(--accent-fill);
+  margin-bottom: 1.75rem;
+}
+
 .note-header {
   max-width: 720px;
   margin: 0 auto;
@@ -263,7 +279,7 @@ p strong { color: var(--ink); font-weight: 600; }
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.01em;
-  color: var(--ink);
+  color: var(--primary);
   margin-bottom: 16px;
 }
 
@@ -300,7 +316,7 @@ p strong { color: var(--ink); font-weight: 600; }
   color: var(--ink-light);
   line-height: 1.6;
   padding-left: 16px;
-  border-left: 2px solid var(--accent);
+  border-left: 2px solid var(--accent-fill);
   font-family: var(--font-body);
 }
 
